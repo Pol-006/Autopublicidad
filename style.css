@@ -1,0 +1,141 @@
+:root {
+    --bg-color: white;
+    --text-color: #222;
+    --header-bg: #FCA17D;
+    --highlight: #FCA17D;
+    --subtitle-color: #555;
+    --text-muted: #666;
+    --contact-color: #444;
+    --price-color: #777;
+    --strong-color: aqua;
+  }
+
+body {
+    background-color: white;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    width: 70%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    width: 70%;
+    max-width: 600px;
+    top: 20px;
+    background-color: #FCA17D;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+h1 {
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 1em;
+    text-align: center;
+}
+.word {
+    color: #333745;
+    text-align: center;
+    margin: 0;
+    font-size: 1.8em;
+}
+@keyframes uno
+{ 0% { transform: rotate(45deg);}
+50% { transform: rotate(180deg);}
+100% { transform: rotate(360deg);}
+}
+.uno {
+width: 200px ;
+height: 200px;
+animation: uno 5s infinite alternate;
+}
+@keyframes dos
+{ 0% { transform: scale(1.0);}
+50% { transform: scale(0.8);}
+100% { transform: scale(0.6);}
+}
+.dos:hover {
+        animation: dos 5s infinite alternate;
+}
+/* Contenido */
+
+
+.salmon 
+{
+color:  #FCA17D;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+h1, h3 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 1.5em;
+    color: #555;
+    margin-bottom: 1.5em;
+    text-align: center;
+}
+
+.text {
+    font-size: 1.2em;
+    color: #666;
+    margin-bottom: 2em;
+    text-align: center;
+}
+
+.contact {
+    font-size: 1.3em;
+    color: #444;
+    margin: 1.5em 0;
+    text-align: center;
+}
+
+.contact strong {
+    color: aqua;
+}
+
+.price {
+    font-size: 1.1em;
+    color: #777;
+    font-style: italic;
+    text-align: center;
+}
+
+.celeste {
+color: aqua;
+}
+
+h3 {
+color: #FCA17D;
+font-size: 1.3em;
+
+}
+
+.endtext{
+    font-size: 1.2em;
+    font-weight: 700;
+    color:aqua;
+}
